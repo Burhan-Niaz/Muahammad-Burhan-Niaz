@@ -21,7 +21,7 @@ IBM Certified in Data Science
 
 
 ## 🛠 Skills
-Javascript, HTML, CSS, Machine Learning, Data Science , Artifical Intelligence
+ Machine Learning, Data Science , Artifical Intelligence,Javascript, HTML, CSS,
 
 
 ## Educational Status
